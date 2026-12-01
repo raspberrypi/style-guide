@@ -1021,7 +1021,7 @@ Cascading Style Sheets (CSS)| A style sheet language| Capitalise; lowercase **st
 |Earth|Our planet|Capitalise when referring to the planet|Planet earth|
 |eBay|An online marketplace| No hyphen; capitalise 'B' |e-Bay; ebay|
 |Ed and Izzy| The two Astro Pi units sent to the ISS with Tim Peake|Capitalise both names; always refer to them together unless context dictates otherwise| Ed & Izzy; ed and izzy|
-|egde AI|The deployment of AI models directly on local devices|Two words (no hyphen); 'AI' in all caps|edge-AI; Edge AI|
+|edge AI|The deployment of AI models directly on local devices|Two words (no hyphen); 'AI' in all caps|edge-AI; Edge AI|
 |email|Electronic mail| No hyphen |e-mail|
 |emoji, emojis|Pictographic characters used in digital communication|Plural is emojis (no 'e' before the 's')|emojies|
 |Emotiv| Company producing EEG headsets for neuro-signal work|Capitalise; no 'e' at the end| emotiv; Emotive
@@ -1090,7 +1090,7 @@ Cascading Style Sheets (CSS)| A style sheet language| Capitalise; lowercase **st
 |HAT+ (see also **Power HAT+**; see also **HAT** in [Acronyms and initialisms](#acronyms-and-initialisms))| HAT specificiation, beginning Dec 2023| All caps| Hat plus; Hat+|
 |Hazard3 (see also **RISC-V** in [Acronyms and initialisms](#acronyms-and-initialisms))|An open source RISC-V core used in RP2350 microcontrollers|Captial 'H'; no space before the '3'; don't imply that Raspberry Pi owns Hazard3; include 'RISC-V' when context requires clarity, for example, 'RP2350 uses the dual-core Hazard3 RISC-V processor'|Raspberry Pi's Hazard3|
 |heatsink|A passive cooling component designed to absorb heat from electronic or mechanical components|One word; lowercase|heat sink|
-|HMDI®| Proprietary technology used to transmit high-quality audio and video signals between devices | All caps; use the ® symbol on first mention|hdmi|
+|HDMI®| Proprietary technology used to transmit high-quality audio and video signals between devices | All caps; use the ® symbol on first mention|hdmi|
 |help desk| Support service or department| Two words|helpdesk|
 |hi-fi|High-fidelity audio system|Hyphenated|Hi-Fi; hifi|
 |homepage|Main page of a website|One word; lowercase|home page|

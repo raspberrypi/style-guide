@@ -657,10 +657,10 @@ Compute Module IO boards do include 'the' because you're referring to the carrie
 
 |Official name|Shortened version|Naming notes|Key product difference|
 |---|---|---|---|
-|**Compute Module 5 IO board**|**CM5IO**|Named based on corresponding **Compute Module 5**.||
-|**Compute Module 4 IO board**|**CM4IO**|Named based on corresponding **Compute Module 4**.|Designed to fit the new Compute Module form factor.|
-|**Compute Module IO board version 3**|**CMIO3**|Named based on corresponding **Compute Module 3**.|Added a microSD card slot.
-|**Compute Module IO board version 1**|**CMIO**; **CMIO1**|Named based on the original Compute Module.||
+|**Compute Module 5 IO Board**|**CM5IO**|Named based on corresponding **Compute Module 5**.||
+|**Compute Module 4 IO Board**|**CM4IO**|Named based on corresponding **Compute Module 4**.|Designed to fit the new Compute Module form factor.|
+|**Compute Module IO Board version 3**|**CMIO3**|Named based on corresponding **Compute Module 3**.|Added a microSD card slot.
+|**Compute Module IO Board version 1**|**CMIO**; **CMIO1**|Named based on the original Compute Module.||
 
 ## Capitalisation
 

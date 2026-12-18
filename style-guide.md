@@ -1169,7 +1169,7 @@ Cascading Style Sheets (CSS)| A style sheet language| Capitalise; lowercase **st
 |M key| Edge connector standard for M.2 PCIe peripherals; used to differentiate connector types (for example, B key)|Capitalise 'M' only; don't hyphenate |M Key; M-key|
 |M.2|Specification for internally mounted computer expansion cards and connectors|Capitalise; always include a full stop between 'M' and '2'|M2, m.2|
 |Mac|Macintosh; an **Apple** line of personal computers|Capitalise when referring to the computer  |mac; MAC|
-|Mac address|Media Access Control address; hardware identifier for a network interface|Lowercase 'address'; not related to Apple **Mac**|MAC address; Mac Address|
+|MAC address|Media Access Control address; hardware identifier for a network interface|Lowercase 'address'; not related to Apple **Mac**|mac address; Mac address; Mac Address|
 |MacBook; MacBook Air; MacBook Pro | **Apple** trademarks| Don't add an 's to pluralise|Macbooks|
 |machine learning|A subset of **artificial intelligence** focused on algorithms that learn patterns from data through training rather than through explicit programming; it doesn't involve understanding or awareness.|Lowercase|Machine Learning|
 |machine-learning model|A mathematical or statistical model created through machine-learning algorithms; it doesn't possess understanding, intent, or awareness.|Lowercase|Machine-Learning Model|
